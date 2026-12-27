@@ -1,0 +1,34 @@
+@font-face{font-family:"Albert Sans";src:url(fonts/albert-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#17130f;--soft:#5b534a;--sun:#ffd21f;--night:#0e0c24;--line:#ded8cf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(34px,5.2vw,60px);line-height:1.05;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
+h3{font-size:21px;line-height:1.3;font-weight:600}
+p{max-width:62ch;text-wrap:pretty}a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid #1b6fe0;outline-offset:3px;border-radius:3px}
+.band{padding:clamp(48px,7vw,104px) max(5vw,20px)}.in{max-width:1200px;margin:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:12px;z-index:2}
+header{padding:12px max(5vw,20px)}header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;font-size:19px;text-decoration:none}.logo svg{width:28px;height:28px}
+nav{display:flex;gap:24px}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover,nav [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.hero{padding:clamp(28px,5vw,72px) max(5vw,20px) clamp(28px,4vw,56px)}.hero .in{display:grid;gap:20px 56px;align-items:end}.hero p{font-size:19px}
+.spec{display:block;width:100%;height:clamp(230px,42vh,440px)}
+.lines{position:relative;height:58px;overflow:hidden}.lines li{position:absolute;top:10px;transform:translateX(-50%);text-align:center;font-size:14px;line-height:1.3;white-space:nowrap}.lines span{display:none;color:var(--soft)}.lines li:first-child{transform:translateX(-30%)}
+.cap{padding:0 max(5vw,20px);color:var(--soft);font-size:15px}.lines{height:40px}
+.night{background:var(--night);color:#eeeafb}.night p{color:#c3bcdd}.sun{background:var(--sun)}
+.stack>*+*{margin-top:18px}.two{display:grid;gap:40px 72px}
+.tag{font-weight:600}.night .tag{color:#c6b8f5}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:24px;background:#c6b8f5;color:#0e0c24;font-weight:600;text-decoration:none}.btn:hover{background:#ddd3fb}.btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:#3a332b}
+.phones{display:flex;justify-content:center;gap:clamp(12px,2vw,24px)}.phones img{display:block;width:100%;height:auto;border-radius:clamp(14px,2vw,26px);border:1px solid #3b3568}.phones div{flex:0 1 270px}.phones div+div{margin-top:clamp(20px,4vw,56px)}
+figcaption{margin-top:18px;font-size:15px;color:#a79fc6;text-align:center}
+.rows>*{display:grid;gap:6px 48px;padding:24px 0;border-top:1px solid var(--line)}.rows>*:last-child{border-bottom:1px solid var(--line)}.rows p{color:var(--soft)}
+.night .rows>*{border-color:#2f2a55}.night .rows p{color:#c3bcdd}
+.head{margin-bottom:36px}.mail{font-size:clamp(23px,5.2vw,52px);font-weight:600;letter-spacing:-.02em;line-height:1.2;overflow-wrap:anywhere}
+.steps{counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:14px 0}.steps li::before{content:counter(s);font-size:26px;font-weight:300;line-height:1.2;color:#c6b8f5}
+footer{padding:36px max(5vw,20px);border-top:1px solid var(--line);font-size:15px}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}footer a{display:inline-block;padding:8px 0}footer div div{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr;align-items:center}.two.top{align-items:start}.hero .in{grid-template-columns:1.5fr 1fr}.hero.one .in{grid-template-columns:1fr}.rows>*{grid-template-columns:1fr 1.6fr}}
+@media(min-width:900px){.lines{height:58px}.lines span{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
