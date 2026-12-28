@@ -28,6 +28,7 @@ figcaption{margin-top:18px;font-size:15px;color:#a79fc6;text-align:center}
 .night .rows>*{border-color:#2f2a55}.night .rows p{color:#c3bcdd}
 .head{margin-bottom:36px}.mail{font-size:clamp(23px,5.2vw,52px);font-weight:600;letter-spacing:-.02em;line-height:1.2;overflow-wrap:anywhere}
 .steps{counter-reset:s}.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:14px 0}.steps li::before{content:counter(s);font-size:26px;font-weight:300;line-height:1.2;color:#c6b8f5}
+.legal h2{font-size:26px;margin-top:44px}.legal h2+*{margin-top:12px}.legal p+p,.legal p+ul,.legal ul+p{margin-top:14px}.legal h1+p{margin-top:18px}.legal ul{list-style:disc;padding-left:22px;max-width:62ch}.legal li+li{margin-top:8px}.legal a{overflow-wrap:anywhere}.legal .important{border:2px solid var(--ink);border-radius:14px;padding:22px 24px;margin-top:32px;max-width:calc(62ch + 48px)}.legal .important h2{margin-top:0}
 footer{padding:36px max(5vw,20px);border-top:1px solid var(--line);font-size:15px}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}footer a{display:inline-block;padding:8px 0}footer div div{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center}
 @media(min-width:760px){.two{grid-template-columns:1fr 1fr;align-items:center}.two.top{align-items:start}.hero .in{grid-template-columns:1.5fr 1fr}.hero.one .in{grid-template-columns:1fr}.rows>*{grid-template-columns:1fr 1.6fr}}
 @media(min-width:900px){.lines{height:58px}.lines span{display:block}}
